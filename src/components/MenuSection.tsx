@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight, FileText } from "lucide-react";
+import { ArrowUpRight, FileText, QrCode } from "lucide-react";
 import { translateMenuText } from "@/i18n/menu-copy";
 import { menuData } from "@/data/menu-data";
 import { menuCategoryVisuals } from "@/data/menu-category-visuals";
@@ -72,18 +72,34 @@ export function MenuSection() {
               {t.menu.title}
             </span>
           </h2>
-          <a
-            href="/speisekarte.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm text-violet-100/90 transition-colors hover:border-emerald-400/40 hover:text-emerald-300"
-          >
-            <FileText className="h-4 w-4" strokeWidth={1.75} aria-hidden />
-            {t.menu.pdfCta}
-            <ArrowUpRight className="h-4 w-4" aria-hidden />
-            <span className="sr-only">{t.links.newTab}</span>
-          </a>
-          <div className="mt-3">
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+            <a
+              href="https://karte.haze-chill.com/speisekarte"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-emerald-400/45 bg-emerald-500/12 px-4 py-2 text-sm font-medium text-emerald-200 transition-colors hover:border-emerald-300/70 hover:bg-emerald-500/20"
+            >
+              <QrCode className="h-4 w-4" strokeWidth={1.75} aria-hidden />
+              {t.menu.qrSystemCta}
+              <ArrowUpRight className="h-4 w-4" aria-hidden />
+              <span className="sr-only">{t.links.newTab}</span>
+            </a>
+            <a
+              href="/speisekarte.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm text-violet-100/90 transition-colors hover:border-emerald-400/40 hover:text-emerald-300"
+            >
+              <FileText className="h-4 w-4" strokeWidth={1.75} aria-hidden />
+              {t.menu.pdfCta}
+              <ArrowUpRight className="h-4 w-4" aria-hidden />
+              <span className="sr-only">{t.links.newTab}</span>
+            </a>
+          </div>
+          <p className="mx-auto mt-3 max-w-2xl text-xs leading-relaxed text-violet-200/70 sm:text-sm">
+            {t.menu.qrSystemNote}
+          </p>
+          <div className="mt-2">
             <Link href="/speisekarte" className="inline-flex min-h-11 items-center text-sm text-emerald-300 underline underline-offset-4">
               {t.menu.fullMenuCta}
             </Link>

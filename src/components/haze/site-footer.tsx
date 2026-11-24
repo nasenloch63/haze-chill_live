@@ -58,6 +58,15 @@ export function SiteFooter() {
               {t.menu.title}
             </Link>
             <span className="text-violet-600/60" aria-hidden>·</span>
+            <a
+              href="https://karte.haze-chill.com/speisekarte"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-emerald-300/90"
+            >
+              {t.footer.qrMenuLink}
+            </a>
+            <span className="text-violet-600/60" aria-hidden>·</span>
             <Link
               href="/links"
               className="transition-colors hover:text-emerald-300/90"

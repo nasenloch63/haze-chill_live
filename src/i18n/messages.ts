@@ -6,6 +6,8 @@ export type Messages = {
     intro: string;
     menu: string;
     menuDescription: string;
+    qrMenu: string;
+    qrMenuDescription: string;
     mapsDescription: string;
     website: string;
     newTab: string;
@@ -78,12 +80,15 @@ export type Messages = {
   footer: {
     region: string;
     copyright: string;
+    qrMenuLink: string;
     legalImpressum: string;
     legalPrivacy: string;
   };
   menu: {
     title: string;
     pdfCta: string;
+    qrSystemCta: string;
+    qrSystemNote: string;
     fullMenuCta: string;
     categoriesAria: string;
     priceAria: (price: string) => string;
@@ -161,6 +166,8 @@ export const messages: Record<Locale, Messages> = {
       intro: "Dein Spot in Kassel. Alle wichtigen Links an einem Ort.",
       menu: "Speisekarte",
       menuDescription: "Drinks, Snacks & Sweets · PDF öffnen",
+      qrMenu: "Digitale QR-Speisekarte (Neu)",
+      qrMenuDescription: "Vorschau auf unser neues QR-Bestell- & Punktesystem · Bald direkt am Tisch",
       mapsDescription: "Finde uns & plane deine Anfahrt",
       website: "Zur Website",
       newTab: "(öffnet in einem neuen Tab)",
@@ -237,12 +244,16 @@ export const messages: Record<Locale, Messages> = {
     footer: {
       region: "Kassel, Hessen, Deutschland",
       copyright: "Haze and Chill",
+      qrMenuLink: "QR-Speisekarte ↗",
       legalImpressum: "Impressum",
       legalPrivacy: "Datenschutz",
     },
     menu: {
       title: "Menü",
       pdfCta: "Speisekarte als PDF",
+      qrSystemCta: "Digitale QR-Speisekarte & Punkte",
+      qrSystemNote:
+        "Bald direkt an jedem Tisch: Unser neues QR-Bestell- & Treuepunkte-System unter karte.haze-chill.com geht in Kürze live — Drinks direkt bestellen, Tisch-Service rufen & Punkte sammeln.",
       fullMenuCta: "Alle Speisen und Getränke auf einer Seite",
       categoriesAria: "Menü-Kategorien",
       priceAria: (price) => `Preis ${price}`,
@@ -350,6 +361,8 @@ export const messages: Record<Locale, Messages> = {
       intro: "Your spot in Kassel. All the links you need in one place.",
       menu: "Menu",
       menuDescription: "Drinks, snacks & sweets · Open PDF",
+      qrMenu: "Digital QR Menu (New)",
+      qrMenuDescription: "Preview our new QR ordering & loyalty system · Coming to all tables soon",
       mapsDescription: "Find us & plan your visit",
       website: "Visit our website",
       newTab: "(opens in a new tab)",
@@ -424,12 +437,16 @@ export const messages: Record<Locale, Messages> = {
     footer: {
       region: "Kassel, Hessen, Germany",
       copyright: "Haze and Chill",
+      qrMenuLink: "QR Menu ↗",
       legalImpressum: "Legal notice",
       legalPrivacy: "Privacy",
     },
     menu: {
       title: "The Menu",
       pdfCta: "Original menu PDF (German)",
+      qrSystemCta: "Digital QR Menu & Points",
+      qrSystemNote:
+        "Coming soon to every table: our new QR table-ordering & loyalty points system at karte.haze-chill.com is launching soon — order drinks directly, call table service & collect points.",
       fullMenuCta: "All food and drinks on one page",
       categoriesAria: "Menu categories",
       priceAria: (price) => `Price ${price}`,

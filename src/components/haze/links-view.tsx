@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { TikTokIcon } from "@/components/haze/tiktok-icon";
-import { ArrowUpRight, Globe, Facebook, Instagram, MapPin, UtensilsCrossed } from "lucide-react";
+import { ArrowUpRight, Globe, Facebook, Instagram, MapPin, QrCode, UtensilsCrossed } from "lucide-react";
 import { FACEBOOK_URL, TIKTOK_URL } from "@/lib/social-links";
 import { GradientLogoMark } from "@/components/haze/gradient-logo-mark";
 import { LanguageToggle } from "@/components/haze/language-toggle";
@@ -12,6 +12,15 @@ import { WebsiteCredit } from "@/components/haze/website-credit";
 export function LinksView() {
   const { t } = useLanguage();
   const links = [
+    {
+      href: "https://karte.haze-chill.com/speisekarte",
+      title: t.links.qrMenu,
+      description: t.links.qrMenuDescription,
+      icon: QrCode,
+      className:
+        "border-emerald-400/45 bg-emerald-500/12 hover:border-emerald-300/70 hover:bg-emerald-500/18",
+      iconClassName: "bg-emerald-400/15 text-emerald-300",
+    },
     {
       href: "/speisekarte.pdf",
       title: t.links.menu,
