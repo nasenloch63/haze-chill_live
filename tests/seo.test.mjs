@@ -21,7 +21,7 @@ test("LLM text uses every current menu item, price and complete FAQ answer", () 
   for (const item of menuData.flatMap(category => category.items)) assert(full.includes("- " + item.name + ": " + item.price), item.name);
   for (const item of faqItems) assert(full.includes(item.question) && full.includes(item.answer));
   assert(buildLlmsIndex().includes(seoConfig.baseUrl + "/gaming-kassel"));
-  assert(full.includes("17:00–02:00"));
+  assert(full.includes("15:00–03:00"));
   assert(!full.includes("Xbox") && !full.includes("Nintendo Switch"));
 });
 test("Gaming metadata uses the canonical production host and permits indexing", () => {

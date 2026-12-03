@@ -33,7 +33,7 @@ const siteGraph = {
     openingHoursSpecification: [{
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      opens: "17:00", closes: "02:00",
+      opens: "15:00", closes: "03:00",
     }],
     amenityFeature: [
       { "@type": "LocationFeatureSpecification", name: "PlayStation", value: true },

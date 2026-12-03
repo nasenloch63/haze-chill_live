@@ -9,7 +9,7 @@ export function buildLlmsIndex() {
     "# Haze & Chill Café & Gaming Lounge Kassel", "",
     "> Café und Gaming Lounge in der Kasseler Innenstadt. PlayStation, Kaffee, hausgemachter Eistee, Cocktails, Snacks und Terrasse.", "",
     `Adresse: ${siteLegal.addressLine1}, ${siteLegal.addressLine2}, Deutschland.`,
-    "Öffnungszeiten: täglich 17:00–02:00 Uhr (bis Ende).",
+    "Öffnungszeiten: täglich 15:00–03:00 Uhr (bis Ende).",
     "Gaming: PlayStation; aktuelle Spiele, Verfügbarkeit und Konditionen beim Team erfragen.",
     "Tischanfragen werden erst nach persönlicher Bestätigung verbindlich. Konsolennutzung gesondert abstimmen.",
     "Kein Verkauf von Cannabis, CBD- oder THC-Produkten.", "",

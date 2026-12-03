@@ -1,5 +1,5 @@
-export const reservationTimes = Array.from({ length: 18 }, (_, index) => {
-  const minutes = (17 * 60 + index * 30) % (24 * 60);
+export const reservationTimes = Array.from({ length: 24 }, (_, index) => {
+  const minutes = (15 * 60 + index * 30) % (24 * 60);
   return `${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
 });
 
@@ -28,7 +28,7 @@ export function berlinDate(now = new Date()) {
 export function reservationArrival(date: string, time: string) {
   const evening = new Date(date + "T12:00:00Z");
   if (Number.isNaN(evening.getTime()) || !reservationTimes.includes(time)) return null;
-  if (time < "02:00") evening.setUTCDate(evening.getUTCDate() + 1);
+  if (time < "03:00") evening.setUTCDate(evening.getUTCDate() + 1);
   const arrivalDate = evening.toISOString().slice(0, 10);
   const wallTime = Date.parse(arrivalDate + "T" + time + ":00Z");
   const formatter = new Intl.DateTimeFormat("en-GB", {

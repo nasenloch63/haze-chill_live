@@ -16,7 +16,7 @@ const features = [
   { icon: Gamepad2, title: "UFC, FIFA 27, Fortnite & Tekken", body: "Fußballmatch, Kampf im Octagon, Battle Royale oder ein Duell in der aktuellen Tekken-Version – bei uns findet ihr Spiele für unterschiedliche Vorlieben. Sagt uns bei der Anfrage, welches Spiel ihr spielen möchtet." },
   { icon: Gamepad2, title: "Zusammen zocken", body: "Bei uns stehen mehrere PS5-Konsolen für euren Gaming-Abend bereit. Kommt mit Freunden vorbei und spielt gemeinsam oder gegeneinander." },
   { icon: GlassWater, title: "Drinks in Reichweite", body: "Hausgemachter Eistee, Shakes oder Cocktails, auch alkoholfrei. Dazu Nachos oder ein Toast aus unserer Speisekarte." },
-  { icon: Moon, title: "Den Abend genießen", body: "Nach der Runde bleibt ihr in der Lounge oder geht auf die Terrasse. Wir sind täglich von 17:00 bis 02:00 Uhr (bis Ende) für euch da." },
+  { icon: Moon, title: "Den Abend genießen", body: "Nach der Runde bleibt ihr in der Lounge oder geht auf die Terrasse. Wir sind täglich von 15:00 bis 03:00 Uhr (bis Ende) für euch da." },
 ];
 
 const featuresEn = [
@@ -24,7 +24,7 @@ const featuresEn = [
   { icon: Gamepad2, title: "UFC, FIFA 27, Fortnite & Tekken", body: "A football match, a fight in the Octagon, battle royale or a head-to-head in the latest Tekken – choose a game to suit your group. Let us know your preferred game when you request a spot." },
   { icon: Gamepad2, title: "Play together", body: "We have several PS5 consoles ready for your gaming night. Bring your friends and play together or challenge each other." },
   { icon: GlassWater, title: "Drinks and snacks", body: "Choose a homemade iced tea, shake or cocktail, with alcohol-free options too. Pick up some nachos or a toastie from our menu." },
-  { icon: Moon, title: "Stay for the evening", body: "After your game, stay in the lounge or head out to the terrace. We’re open daily from 5 pm to 2 am." },
+  { icon: Moon, title: "Stay for the evening", body: "After your game, stay in the lounge or head out to the terrace. We’re open daily from 3 pm to 3 am." },
 ];
 
 const pageCopy = {
@@ -42,7 +42,7 @@ const pageCopy = {
     "exploreLounge": "Lounge und Terrasse entdecken",
     "faqTitle": "Gut zu wissen, bevor ihr loslegt.",
     "visitTitle": "Bereit für euren nächsten Abend?",
-    "hours": "Täglich 17:00–02:00 Uhr (bis Ende).",
+    "hours": "Täglich 15:00–03:00 Uhr (bis Ende).",
     "requestTable": "Tisch & Gaming anfragen",
     "directions": "Anfahrt auf Google Maps",
     "newTab": " (öffnet in einem neuen Tab)"
@@ -61,7 +61,7 @@ const pageCopy = {
     "exploreLounge": "Explore the lounge and terrace",
     "faqTitle": "What to know before you play",
     "visitTitle": "Ready for your next night out?",
-    "hours": "Open daily from 5 pm to 2 am (closing time).",
+    "hours": "Open daily from 3 pm to 3 am (closing time).",
     "requestTable": "Request a table and gaming",
     "directions": "Directions on Google Maps",
     "newTab": " (opens in a new tab)"

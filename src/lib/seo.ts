@@ -6,7 +6,7 @@ export const seoConfig = {
   defaultTitle: "Haze & Chill – Café & Gaming Lounge in Kassel",
   titleTemplate: "%s | Haze and Chill Kassel",
   defaultDescription:
-    "Café & Gaming Lounge in Kassels Innenstadt: PlayStation, Cocktails, hausgemachter Eistee, Snacks und Terrasse. Täglich ab 17 Uhr. Plane deinen Abend bei Haze & Chill.",
+    "Café & Gaming Lounge in Kassels Innenstadt: PlayStation, Cocktails, hausgemachter Eistee, Snacks und Terrasse. Täglich ab 15 Uhr. Plane deinen Abend bei Haze & Chill.",
   defaultOgImage: "/gallery/social-card.jpg",
   instagramUrl: "https://www.instagram.com/haze_and_chill_cafe/",
   mapsUrl: "https://maps.app.goo.gl/gEjB6Sn8PR39p6YH7",

@@ -198,7 +198,7 @@ export const messages: Record<Locale, Messages> = {
       heading: "Café & Gaming Lounge in Kassel",
       locationLine: "Kassel · Innenstadt",
       subtitle:
-        "PlayStation mit Freunden, Drinks in der Hand und Neon im Blick. Dein Abend mit Gaming, Café und Terrasse – täglich ab 17 Uhr.",
+        "PlayStation mit Freunden, Drinks in der Hand und Neon im Blick. Dein Abend mit Gaming, Café und Terrasse – täglich ab 15 Uhr.",
       menuCta: "Zum Menü",
       reservationCta: "Tisch anfragen",
       vibeCta: "Gaming entdecken",
@@ -234,12 +234,12 @@ export const messages: Record<Locale, Messages> = {
     location: {
       title: "Standort & Zeiten",
       intro:
-        "Du findest Haze & Chill in der Kölnischen Str. 12–14, 34117 Kassel. Ob Gaming-Abend mit Freunden, ein Cocktail nach Feierabend oder eine Pause auf der Terrasse: Unser Café und unsere Lounge sind täglich von 17:00 bis 02:00 Uhr (bis Ende) geöffnet.",
+        "Du findest Haze & Chill in der Kölnischen Str. 12–14, 34117 Kassel. Ob Gaming-Abend mit Freunden, ein Cocktail nach Feierabend oder eine Pause auf der Terrasse: Unser Café und unsere Lounge sind täglich von 15:00 bis 03:00 Uhr (bis Ende) geöffnet.",
       colDay: "Tag",
       colHours: "Uhrzeit",
       mapTitle: "Karte",
       mapIframeTitle: "Haze and Chill Kassel auf Google Maps",
-      rows: [{ day: "Montag – Sonntag", time: "17:00 – 02:00 Uhr (bis Ende)" }],
+      rows: [{ day: "Montag – Sonntag", time: "15:00 – 03:00 Uhr (bis Ende)" }],
     },
     footer: {
       region: "Kassel, Hessen, Deutschland",
@@ -393,7 +393,7 @@ export const messages: Record<Locale, Messages> = {
       heading: "Café & Gaming Lounge in Kassel",
       locationLine: "Central Kassel",
       subtitle:
-        "PlayStation with friends, a drink in hand and neon all around. Your evening of gaming, café and terrace – open daily from 5 pm.",
+        "PlayStation with friends, a drink in hand and neon all around. Your evening of gaming, café and terrace – open daily from 3 pm.",
       menuCta: "View Menu",
       reservationCta: "Request a table",
       vibeCta: "Explore gaming",
@@ -427,12 +427,12 @@ export const messages: Record<Locale, Messages> = {
     location: {
       title: "Location & Hours",
       intro:
-        "Find Haze & Chill at Kölnische Str. 12–14, 34117 Kassel. Come for a gaming evening with friends, cocktails after work or a break on the terrace. Our café and lounge are open daily from 5 pm to 2 am (until closing).",
+        "Find Haze & Chill at Kölnische Str. 12–14, 34117 Kassel. Come for a gaming evening with friends, cocktails after work or a break on the terrace. Our café and lounge are open daily from 3 pm to 3 am (until closing).",
       colDay: "Day",
       colHours: "Hours",
       mapTitle: "Map",
       mapIframeTitle: "Haze and Chill Kassel on Google Maps",
-      rows: [{ day: "Monday – Sunday", time: "17:00 – 02:00 (till the end)" }],
+      rows: [{ day: "Monday – Sunday", time: "15:00 – 03:00 (till the end)" }],
     },
     footer: {
       region: "Kassel, Hessen, Germany",

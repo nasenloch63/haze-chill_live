@@ -13,7 +13,7 @@ const pageCopy = {
   de: {
     "breadcrumb": "Speisekarte",
     "title": "Speisekarte & Preise",
-    "intro": "Kaffee, Cocktails, Snacks und Desserts in der Kölnischen Str. 12-14, 34117 Kassel. Wir sind täglich von 17:00 bis 02:00 Uhr (bis Ende) für dich da.",
+    "intro": "Kaffee, Cocktails, Snacks und Desserts in der Kölnischen Str. 12-14, 34117 Kassel. Wir sind täglich von 15:00 bis 03:00 Uhr (bis Ende) für dich da.",
     "qrCta": "Digitale QR-Speisekarte & Punkte ansehen ↗",
     "qrNote": "Bald direkt an jedem Tisch: Über unser neues QR-Bestell- & Treuepunkte-System unter karte.haze-chill.com bestellst du künftig direkt vom Tisch, rufst den Tisch-Service und sammelst Punkte für Gratis-Drinks & Gaming-Zeit.",
     "pdf": "Original-Speisekarte als PDF",
@@ -26,7 +26,7 @@ const pageCopy = {
   en: {
     "breadcrumb": "Menu",
     "title": "Menu & prices",
-    "intro": "Coffee, cocktails, snacks and desserts at Kölnische Str. 12–14, 34117 Kassel. Open daily from 5 pm to 2 am (closing time).",
+    "intro": "Coffee, cocktails, snacks and desserts at Kölnische Str. 12–14, 34117 Kassel. Open daily from 3 pm to 3 am (closing time).",
     "qrCta": "Preview Digital QR Menu & Points ↗",
     "qrNote": "Coming soon to every table: with our new QR ordering & loyalty system at karte.haze-chill.com, you will soon be able to order straight from your table, request table service, and earn points for free drinks & gaming time.",
     "pdf": "Original menu PDF (German)",

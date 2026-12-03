@@ -14,10 +14,10 @@ test("requires 24 elapsed hours, including overnight arrivals and daylight-savin
   for (const [date, time, instant] of [
     ["2026-11-20", "19:00", "2026-11-20T18:00:00Z"],
     ["2026-11-20", "00:30", "2026-11-20T23:30:00Z"],
-    ["2026-03-29", "17:00", "2026-03-29T15:00:00Z"],
-    ["2026-10-25", "17:00", "2026-10-25T16:00:00Z"],
-    ["2026-03-28", "01:30", "2026-03-29T00:30:00Z"],
-    ["2026-10-24", "01:30", "2026-10-24T23:30:00Z"],
+    ["2026-03-29", "15:00", "2026-03-29T13:00:00Z"],
+    ["2026-10-25", "15:00", "2026-10-25T14:00:00Z"],
+    ["2026-03-28", "02:30", "2026-03-29T00:30:00Z"],
+    ["2026-10-24", "02:30", "2026-10-25T01:30:00Z"],
   ]) {
     const boundary = Date.parse(instant) - 86400000;
     assert.equal(validateReservation({ ...valid, date, time }, new Date(boundary)).ok, true);
@@ -26,11 +26,12 @@ test("requires 24 elapsed hours, including overnight arrivals and daylight-savin
 });
 
 test("Berlin arrival dates include the following night and reject elapsed times", () => {
-  const night = validateReservation({ ...valid, date: "2026-10-10", time: "00:30" }, new Date("2026-10-09T16:00:00Z"));
+  const night = validateReservation({ ...valid, date: "2026-10-10", time: "02:30" }, new Date("2026-10-09T16:00:00Z"));
   assert.equal(night.ok, true);
   assert.equal(night.data.arrivalDate, "2026-10-11");
   assert.equal(validateReservation({ ...valid, date: "2026-10-10", time: "17:30" }, now).error, "notice");
-  assert.equal(validateReservation({ ...valid, time: "02:00" }, now).error, "time");
+  assert.equal(validateReservation({ ...valid, time: "03:00" }, now).error, "time");
+  assert.equal(validateReservation({ ...valid, time: "14:30" }, now).error, "time");
   assert.equal(validateReservation({ ...valid, date: "2026-10-09" }, now).error, "date");
 });
 

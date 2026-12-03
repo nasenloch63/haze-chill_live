@@ -16,7 +16,7 @@ const pageCopy = {
     "gamingBody": "Gemeinsam an der PlayStation spielen, zwischendurch einen Shake trinken und danach auf der Terrasse weiterquatschen. Frag für euren Gaming-Abend einen Tisch an und stimmt die Konsolennutzung mit dem Team ab.",
     "exploreGaming": "Gaming Lounge entdecken",
     "address": "Adresse und Öffnungszeiten",
-    "hours": "Täglich 17:00–02:00 Uhr (bis Ende).",
+    "hours": "Täglich 15:00–03:00 Uhr (bis Ende).",
     "directions": "Anfahrt auf Google Maps",
     "newTab": " (öffnet in einem neuen Tab)",
     "faq": "Fragen zum Besuch"
@@ -31,7 +31,7 @@ const pageCopy = {
     "gamingBody": "Play together on PlayStation, grab a shake and catch up on the terrace afterwards. Request a table for your gaming night and check console availability with our team.",
     "exploreGaming": "Explore the gaming lounge",
     "address": "Address and opening hours",
-    "hours": "Open daily from 5 pm to 2 am (closing time).",
+    "hours": "Open daily from 3 pm to 3 am (closing time).",
     "directions": "Directions on Google Maps",
     "newTab": " (opens in a new tab)",
     "faq": "Visitor FAQs"
