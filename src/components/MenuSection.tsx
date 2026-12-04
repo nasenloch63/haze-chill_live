@@ -74,7 +74,7 @@ export function MenuSection() {
           </h2>
           <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
             <a
-              href="https://karte.haze-chill.com/speisekarte"
+              href="https://qr.haze.naser-solutions.de/speisekarte"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-11 items-center gap-2 rounded-full border border-emerald-400/45 bg-emerald-500/12 px-4 py-2 text-sm font-medium text-emerald-200 transition-colors hover:border-emerald-300/70 hover:bg-emerald-500/20"

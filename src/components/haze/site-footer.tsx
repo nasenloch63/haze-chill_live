@@ -59,7 +59,7 @@ export function SiteFooter() {
             </Link>
             <span className="text-violet-600/60" aria-hidden>·</span>
             <a
-              href="https://karte.haze-chill.com/speisekarte"
+              href="https://qr.haze.naser-solutions.de/speisekarte"
               target="_blank"
               rel="noopener noreferrer"
               className="transition-colors hover:text-emerald-300/90"

@@ -13,7 +13,7 @@ export function LinksView() {
   const { t } = useLanguage();
   const links = [
     {
-      href: "https://karte.haze-chill.com/speisekarte",
+      href: "https://qr.haze.naser-solutions.de/speisekarte",
       title: t.links.qrMenu,
       description: t.links.qrMenuDescription,
       icon: QrCode,

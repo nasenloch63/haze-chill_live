@@ -15,7 +15,7 @@ const pageCopy = {
     "title": "Speisekarte & Preise",
     "intro": "Kaffee, Cocktails, Snacks und Desserts in der Kölnischen Str. 12-14, 34117 Kassel. Wir sind täglich von 15:00 bis 03:00 Uhr (bis Ende) für dich da.",
     "qrCta": "Digitale QR-Speisekarte & Punkte ansehen ↗",
-    "qrNote": "Bald direkt an jedem Tisch: Über unser neues QR-Bestell- & Treuepunkte-System unter karte.haze-chill.com bestellst du künftig direkt vom Tisch, rufst den Tisch-Service und sammelst Punkte für Gratis-Drinks & Gaming-Zeit.",
+    "qrNote": "Bald direkt an jedem Tisch: Über unser neues QR-Bestell- & Treuepunkte-System unter qr.haze.naser-solutions.de bestellst du künftig direkt vom Tisch, rufst den Tisch-Service und sammelst Punkte für Gratis-Drinks & Gaming-Zeit.",
     "pdf": "Original-Speisekarte als PDF",
     "newTab": " (öffnet in einem neuen Tab)",
     "allergenInfo": "Alle Preise in Euro. Die Zahlen in eckigen Klammern sind Kennzeichnungen aus der Originalkarte; die Legende zu Allergenen und Zusatzstoffen findest du im PDF. Bei Fragen hilft dir unser Team vor Ort.",
@@ -28,7 +28,7 @@ const pageCopy = {
     "title": "Menu & prices",
     "intro": "Coffee, cocktails, snacks and desserts at Kölnische Str. 12–14, 34117 Kassel. Open daily from 3 pm to 3 am (closing time).",
     "qrCta": "Preview Digital QR Menu & Points ↗",
-    "qrNote": "Coming soon to every table: with our new QR ordering & loyalty system at karte.haze-chill.com, you will soon be able to order straight from your table, request table service, and earn points for free drinks & gaming time.",
+    "qrNote": "Coming soon to every table: with our new QR ordering & loyalty system at qr.haze.naser-solutions.de, you will soon be able to order straight from your table, request table service, and earn points for free drinks & gaming time.",
     "pdf": "Original menu PDF (German)",
     "newTab": " (opens in a new tab)",
     "allergenInfo": "All prices are in euros. Numbers in square brackets refer to the original menu. See the PDF for the allergen and additive key, or ask our team.",
@@ -54,7 +54,7 @@ export function MenuPageView() {
           <h1 className="mt-3 font-display text-4xl font-bold text-white sm:text-5xl">{copy.title}</h1>
           <p className="mt-4 leading-relaxed text-violet-100/80">{copy.intro}</p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href="https://karte.haze-chill.com/speisekarte" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full border border-emerald-400/50 bg-emerald-500/15 px-5 py-2 text-sm font-medium text-emerald-200 hover:bg-emerald-500/25">{copy.qrCta}<span className="sr-only">{copy.newTab}</span></a>
+            <a href="https://qr.haze.naser-solutions.de/speisekarte" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full border border-emerald-400/50 bg-emerald-500/15 px-5 py-2 text-sm font-medium text-emerald-200 hover:bg-emerald-500/25">{copy.qrCta}<span className="sr-only">{copy.newTab}</span></a>
             <a href="/speisekarte.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full border border-white/15 bg-white/[0.04] px-5 py-2 text-sm text-violet-100/90 hover:border-emerald-400/40 hover:text-emerald-200">{copy.pdf}<span className="sr-only">{copy.newTab}</span></a>
           </div>
           <p className="mt-4 text-sm leading-relaxed text-emerald-200/80">{copy.qrNote}</p>
