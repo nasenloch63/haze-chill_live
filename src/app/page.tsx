@@ -8,6 +8,7 @@ import { LocalSeoSections } from "@/components/haze/local-seo-sections";
 import { ArtOfChillGallery } from "@/components/haze/art-gallery";
 import { LoungeExperience } from "@/components/haze/lounge-experience";
 import { GoogleReviewsWall } from "@/components/haze/google-reviews-wall";
+import { PartnersSection } from "@/components/haze/partners-section";
 import { LocationHours } from "@/components/haze/location-hours";
 import { SiteFooter } from "@/components/haze/site-footer";
 import { buildPageMetadata, seoConfig } from "@/lib/seo";
@@ -33,6 +34,7 @@ export default function Home() {
         <MenuSection />
         <ArtOfChillGallery />
         <GoogleReviewsWall />
+        <PartnersSection />
         <LocationHours />
       </main>
       <SiteFooter />
