@@ -105,7 +105,7 @@ export const GlowMenuBar = React.forwardRef<HTMLElement, GlowMenuBarProps>(
           variants={navGlowVariants}
           aria-hidden
         />
-        <ul className="relative z-10 flex max-w-full flex-wrap items-center justify-center gap-1 sm:gap-2">
+        <ul className="relative z-10 flex max-w-full flex-wrap items-center justify-center gap-1 xl:gap-0.5 2xl:gap-2">
           {items.map((item) => {
             const Icon = item.icon;
             const isActive =
@@ -134,7 +134,7 @@ export const GlowMenuBar = React.forwardRef<HTMLElement, GlowMenuBarProps>(
                     />
                     <motion.div
                       className={cn(
-                        "relative z-10 flex items-center gap-1.5 rounded-xl bg-transparent px-2.5 py-2 transition-colors xl:px-3 2xl:gap-2 2xl:px-4",
+                        "relative z-10 flex items-center gap-1.5 rounded-xl bg-transparent px-2.5 py-2 transition-colors xl:px-2 2xl:gap-2 2xl:px-4",
                         isActive
                           ? "text-white"
                           : "text-violet-200/70 group-hover:text-white",
@@ -161,7 +161,7 @@ export const GlowMenuBar = React.forwardRef<HTMLElement, GlowMenuBarProps>(
                     <motion.div
                       aria-hidden="true"
                       className={cn(
-                        "absolute inset-0 z-10 flex items-center gap-1.5 rounded-xl bg-transparent px-2.5 py-2 xl:px-3 2xl:gap-2 2xl:px-4",
+                        "absolute inset-0 z-10 flex items-center gap-1.5 rounded-xl bg-transparent px-2.5 py-2 xl:px-2 2xl:gap-2 2xl:px-4",
                         isActive
                           ? "text-white"
                           : "text-violet-200/70 group-hover:text-white",
