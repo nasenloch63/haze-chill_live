@@ -7,7 +7,9 @@ import { FACEBOOK_URL, TIKTOK_URL } from "@/lib/social-links";
 import { usePathname } from "next/navigation";
 import {
   CalendarDays,
-  Facebook, Instagram,
+  Facebook,
+  Handshake,
+  Instagram,
   MapPin,
   Menu,
   Palette,
@@ -83,6 +85,16 @@ export function SiteNavbar() {
       iconActiveClass: "text-amber-400",
       iconMutedClass: "text-violet-400/55",
       iconHoverClass: "group-hover:text-amber-300",
+    },
+    {
+      icon: Handshake,
+      label: t.nav.partners,
+      href: `${hashBase}#partner`,
+      gradient:
+        "radial-gradient(circle at 50% 50%, rgba(16,185,129,0.35) 0%, rgba(139,92,246,0.16) 42%, transparent 68%)",
+      iconActiveClass: "text-emerald-400",
+      iconMutedClass: "text-violet-400/55",
+      iconHoverClass: "group-hover:text-emerald-300",
     },
     {
       icon: MapPin,

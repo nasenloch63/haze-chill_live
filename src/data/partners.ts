@@ -1,10 +1,19 @@
+export type PartnerLogoVariant =
+  | "gizeh"
+  | "light-badge"
+  | "living-soil"
+  | "kassel-united"
+  | "dhv"
+  | "terpwrap"
+  | "naser";
+
 export interface PartnerItem {
   id: string;
   name: string;
   role: { de: string; en: string };
   href: string;
   logo: string;
-  logoClassName?: string;
+  variant: PartnerLogoVariant;
 }
 
 export const partners: PartnerItem[] = [
@@ -14,7 +23,7 @@ export const partners: PartnerItem[] = [
     role: { de: "Sponsor & Partner", en: "Sponsor & Partner" },
     href: "https://www.gizeh-online.com/",
     logo: "/partners/gizeh.svg",
-    logoClassName: "max-h-11",
+    variant: "gizeh",
   },
   {
     id: "jelly-joker",
@@ -22,7 +31,7 @@ export const partners: PartnerItem[] = [
     role: { de: "Sponsor & Partner · Kassel", en: "Sponsor & Partner · Kassel" },
     href: "https://www.jelly-joker.de/",
     logo: "/partners/jelly-joker.png",
-    logoClassName: "max-h-10 invert brightness-95",
+    variant: "light-badge",
   },
   {
     id: "living-soil-crew",
@@ -30,7 +39,7 @@ export const partners: PartnerItem[] = [
     role: { de: "Event-Partner", en: "Event Partner" },
     href: "https://www.instagram.com/livingsoilcrew/",
     logo: "/partners/living-soil-crew.webp",
-    logoClassName: "max-h-16",
+    variant: "living-soil",
   },
   {
     id: "kassel-united",
@@ -38,7 +47,7 @@ export const partners: PartnerItem[] = [
     role: { de: "Community-Partner", en: "Community Partner" },
     href: "https://www.kassel-united.de/",
     logo: "/partners/kassel-united.webp",
-    logoClassName: "max-h-16 mix-blend-lighten",
+    variant: "kassel-united",
   },
   {
     id: "dhv-kassel",
@@ -46,7 +55,7 @@ export const partners: PartnerItem[] = [
     role: { de: "Community-Partner", en: "Community Partner" },
     href: "https://www.dhvkassel.de/",
     logo: "/partners/dhv-kassel.png",
-    logoClassName: "max-h-11 brightness-125",
+    variant: "dhv",
   },
   {
     id: "terpwrap",
@@ -54,7 +63,7 @@ export const partners: PartnerItem[] = [
     role: { de: "Sponsor & Gewinnspiel-Partner", en: "Sponsor & Giveaway Partner" },
     href: "https://www.instagram.com/terpwrap/",
     logo: "/partners/terpwrap.png",
-    logoClassName: "max-h-12",
+    variant: "terpwrap",
   },
   {
     id: "naser-solutions",
@@ -62,6 +71,6 @@ export const partners: PartnerItem[] = [
     role: { de: "Web & Digital-Partner", en: "Web & Digital Partner" },
     href: "https://www.naser-solutions.de/",
     logo: "/partners/naser-solutions.png",
-    logoClassName: "max-h-14 mix-blend-lighten",
+    variant: "naser",
   },
 ];

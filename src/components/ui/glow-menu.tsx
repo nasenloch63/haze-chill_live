@@ -134,7 +134,7 @@ export const GlowMenuBar = React.forwardRef<HTMLElement, GlowMenuBarProps>(
                     />
                     <motion.div
                       className={cn(
-                        "relative z-10 flex items-center gap-1.5 rounded-xl bg-transparent px-2.5 py-2 transition-colors sm:gap-2 sm:px-4 sm:py-2",
+                        "relative z-10 flex items-center gap-1.5 rounded-xl bg-transparent px-2.5 py-2 transition-colors xl:px-3 2xl:gap-2 2xl:px-4",
                         isActive
                           ? "text-white"
                           : "text-violet-200/70 group-hover:text-white",
@@ -161,7 +161,7 @@ export const GlowMenuBar = React.forwardRef<HTMLElement, GlowMenuBarProps>(
                     <motion.div
                       aria-hidden="true"
                       className={cn(
-                        "absolute inset-0 z-10 flex items-center gap-1.5 rounded-xl bg-transparent px-2.5 py-2 sm:gap-2 sm:px-4 sm:py-2",
+                        "absolute inset-0 z-10 flex items-center gap-1.5 rounded-xl bg-transparent px-2.5 py-2 xl:px-3 2xl:gap-2 2xl:px-4",
                         isActive
                           ? "text-white"
                           : "text-violet-200/70 group-hover:text-white",

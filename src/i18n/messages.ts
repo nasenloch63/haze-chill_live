@@ -19,6 +19,7 @@ export type Messages = {
     lounge: string;
     events: string;
     reviews: string;
+    partners: string;
     visit: string;
     instagramLabel: string;
     tiktokLabel: string;
@@ -179,6 +180,7 @@ export const messages: Record<Locale, Messages> = {
       lounge: "Gaming",
       events: "Events",
       reviews: "Stimmen",
+      partners: "Partner",
       visit: "Besuch",
       instagramLabel: "Haze and Chill auf Instagram",
       tiktokLabel: "Haze and Chill auf TikTok",
@@ -374,6 +376,7 @@ export const messages: Record<Locale, Messages> = {
       lounge: "Gaming",
       events: "Events",
       reviews: "Reviews",
+      partners: "Partners",
       visit: "Visit",
       instagramLabel: "Haze and Chill on Instagram",
       tiktokLabel: "Haze and Chill on TikTok",
