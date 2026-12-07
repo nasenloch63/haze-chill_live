@@ -2,13 +2,18 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, CalendarDays, MapPin } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Film, MapPin } from "lucide-react";
 import { siteLegal } from "@/config/site-legal";
+import {
+  christmasEventCopy,
+  christmasEventPhotos,
+  DHV_KASSEL_CHRISTMAS_URL,
+  DHV_KASSEL_HOME_URL,
+} from "@/data/christmas-event";
 import { useLanguage } from "@/i18n/language-provider";
 
 const sectionCopy = {
   de: {
-    eyebrow: "Events & Community",
     title: "Events im Haze & Chill",
     subtitle: "Unsere monatlichen Community-Abende, Specials & Treffen direkt im Café in Kassel.",
     allEventsCta: "Alle Events & Details",
@@ -23,10 +28,9 @@ const sectionCopy = {
       "Wir sind Gastgeber für die Kasseler Ortsgruppe des Deutschen Hanfverbands. Komm vorbei und tausch dich aus.",
     dhvFlyer: "Offenes Treffen im November",
     dhvDate: "Donnerstag, 19. November 2026, ab 19 Uhr",
-    dhvLink: "Website der Ortsgruppe Kassel",
+    dhvLink: "Hier gucken auf DHV Kassel",
   },
   en: {
-    eyebrow: "Events & Community",
     title: "Events at Haze & Chill",
     subtitle: "Monthly community nights, specials and meetups right at our café in Kassel.",
     allEventsCta: "All events & details",
@@ -41,13 +45,16 @@ const sectionCopy = {
       "We host the Kassel chapter of the German Hemp Association. Drop by to meet the group and join the conversation.",
     dhvFlyer: "November open meeting",
     dhvDate: "Thursday, 19 November 2026 from 7 pm",
-    dhvLink: "Kassel chapter website",
+    dhvLink: "View on DHV Kassel",
   },
 } as const;
 
 export function EventsSection() {
   const { locale } = useLanguage();
   const copy = sectionCopy[locale];
+  const christmas = christmasEventCopy[locale];
+  const leadPhoto = christmasEventPhotos[0];
+  const stripPhotos = christmasEventPhotos.slice(1, 4);
 
   const events = [
     {
@@ -60,6 +67,8 @@ export function EventsSection() {
       image: "/events/canna-cup-dezember.png",
       width: 1080,
       height: 1350,
+      href: DHV_KASSEL_CHRISTMAS_URL,
+      linkLabel: christmas.dhvCta,
     },
     {
       title: copy.dhvTitle,
@@ -71,7 +80,8 @@ export function EventsSection() {
       image: "/events/dhv-kassel-november.png",
       width: 1122,
       height: 1402,
-      href: "https://www.dhvkassel.de/",
+      href: DHV_KASSEL_HOME_URL,
+      linkLabel: copy.dhvLink,
     },
   ];
 
@@ -87,12 +97,9 @@ export function EventsSection() {
       />
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         <header className="mx-auto max-w-3xl text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-emerald-300/90">
-            {copy.eyebrow}
-          </p>
           <h2
             id="home-events-heading"
-            className="mt-3 font-display text-3xl font-bold text-white sm:text-5xl"
+            className="font-display text-3xl font-bold text-white sm:text-5xl"
           >
             <span className="bg-gradient-to-r from-emerald-300 via-teal-200 to-violet-300 bg-clip-text text-transparent">
               {copy.title}
@@ -107,7 +114,97 @@ export function EventsSection() {
           </p>
         </header>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
+        {/* Featured latest event recap: Living Soil Crew Christmas Event */}
+        <article
+          id="christmas-event"
+          className="mt-12 overflow-hidden rounded-3xl border border-emerald-400/25 bg-white/[0.04] backdrop-blur-md"
+        >
+          <div className="grid gap-6 p-5 sm:p-7 lg:grid-cols-[1.08fr_1fr] lg:items-center lg:gap-8">
+            <div className="space-y-3">
+              <Link
+                href="/events#christmas-event"
+                className="group relative block aspect-[4/3] overflow-hidden rounded-2xl border border-white/10 bg-black/40"
+              >
+                <Image
+                  src={leadPhoto.src}
+                  alt={leadPhoto.alt[locale]}
+                  fill
+                  sizes="(min-width: 1024px) 560px, 92vw"
+                  className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                />
+              </Link>
+              <div className="grid grid-cols-3 gap-3">
+                {stripPhotos.map((photo) => (
+                  <Link
+                    key={photo.src}
+                    href="/events#christmas-event"
+                    className="group relative aspect-[4/3] overflow-hidden rounded-xl border border-white/10 bg-black/40"
+                  >
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt[locale]}
+                      fill
+                      sizes="(min-width: 1024px) 180px, 30vw"
+                      className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+                    />
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            <div className="flex flex-col items-start">
+              <p className="flex items-center gap-2 text-sm font-semibold text-emerald-300">
+                <CalendarDays className="h-4 w-4 shrink-0" aria-hidden />
+                <time dateTime="2026-12-04T19:00:00+01:00">{christmas.date}</time>
+              </p>
+              <h3 className="mt-3 font-display text-2xl font-bold text-white sm:text-3xl">
+                {christmas.title}
+              </h3>
+              <p className="mt-1 text-sm font-medium text-violet-200/85">
+                {christmas.subtitle}
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-violet-100/80 sm:text-base">
+                {christmas.recapLead}
+              </p>
+
+              <ul className="mt-5 grid w-full gap-2.5 sm:grid-cols-3">
+                {christmas.highlights.map((item) => (
+                  <li
+                    key={item.label}
+                    className="rounded-2xl border border-white/10 bg-black/30 p-3"
+                  >
+                    <p className="text-xs font-semibold text-emerald-300">{item.label}</p>
+                    <p className="mt-1 text-xs leading-relaxed text-violet-100/70">
+                      {item.text}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Link
+                  href="/events#christmas-event"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-full bg-emerald-400 px-5 text-sm font-semibold text-black transition-colors hover:bg-emerald-300"
+                >
+                  <Film className="h-4 w-4 shrink-0" aria-hidden />
+                  {christmas.galleryCta}
+                </Link>
+                <a
+                  href={DHV_KASSEL_CHRISTMAS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-full border border-violet-400/45 bg-violet-500/10 px-5 text-sm font-semibold text-violet-100 transition-colors hover:border-emerald-400 hover:text-emerald-300"
+                >
+                  {christmas.dhvCta}
+                  <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden />
+                </a>
+              </div>
+              <p className="mt-4 text-xs text-violet-200/55">{christmas.mediaCredit}</p>
+            </div>
+          </div>
+        </article>
+
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
           {events.map((event) => (
             <article
               key={event.image}
@@ -124,17 +221,15 @@ export function EventsSection() {
                 <p className="mt-3 text-sm leading-relaxed text-violet-100/75">
                   {event.body}
                 </p>
-                {event.href ? (
-                  <a
-                    href={event.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-full border border-violet-400/40 px-4 text-sm font-medium text-violet-100 transition-colors hover:border-emerald-400 hover:text-emerald-300"
-                  >
-                    {copy.dhvLink}
-                    <ArrowUpRight className="h-4 w-4" aria-hidden />
-                  </a>
-                ) : null}
+                <a
+                  href={event.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-full border border-violet-400/40 px-4 text-sm font-medium text-violet-100 transition-colors hover:border-emerald-400 hover:text-emerald-300"
+                >
+                  {event.linkLabel}
+                  <ArrowUpRight className="h-4 w-4" aria-hidden />
+                </a>
               </div>
               <figure className="border-t border-white/10 p-5 sm:p-7">
                 <figcaption className="mb-4">

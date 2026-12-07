@@ -3,7 +3,7 @@ import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata = buildPageMetadata({
   title: "Events in Kassel",
-  description: "Monatliche Events mit der Living Soil Crew und offene Treffen der DHV-Ortsgruppe Kassel im Haze & Chill Café.",
+  description: "Rückblick mit Fotos & Videos vom Living Soil Crew Christmas Event sowie monatliche Events und Treffen der DHV-Ortsgruppe Kassel im Haze & Chill Café.",
   path: "/events",
 });
 
