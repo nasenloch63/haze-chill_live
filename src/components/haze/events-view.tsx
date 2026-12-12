@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowUpRight, CalendarDays, MapPin } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Gift, Instagram, MapPin } from "lucide-react";
 import { EventMediaGallery } from "@/components/haze/event-media-gallery";
 import { SiteFooter } from "@/components/haze/site-footer";
 import { SiteNavbar } from "@/components/haze/site-navbar";
@@ -9,7 +9,6 @@ import { siteLegal } from "@/config/site-legal";
 import {
   christmasEventCopy,
   DHV_KASSEL_CHRISTMAS_URL,
-  DHV_KASSEL_HOME_URL,
 } from "@/data/christmas-event";
 import { useLanguage } from "@/i18n/language-provider";
 
@@ -19,30 +18,40 @@ const copy = {
     intro: "Rückblick auf das Living Soil Crew Christmas Event sowie unsere monatlichen Veranstaltungen im Café in Kassel.",
     monthlyHeading: "Monatliche Formate & Flyer",
     livingSoilSchedule: "Jeden ersten Freitag im Monat",
-    livingSoilBody: "Einmal im Monat veranstalten wir gemeinsam mit der Living Soil Crew einen Abend bei uns im Café.",
-    livingSoilFlyer: "Kasseler Canna-Cup · Christmas Edition",
-    livingSoilDate: "Freitag, 4. Dezember 2026, um 19 Uhr",
+    livingSoilBody: "Einmal im Monat veranstalten wir gemeinsam mit der Living Soil Crew den Kasseler Canna-Cup bei uns im Café – alle 2027-Termine im Überblick.",
+    livingSoilFlyer: "Kasseler Canna-Cup · Termine 2027",
+    livingSoilDate: "Jeden 1. Freitag ab 20 Uhr (Start: 08.01.2027)",
+    livingSoilLink: "Termine 2027 auf DHV Kassel",
     dhvTitle: "Offenes Treffen der DHV-Ortsgruppe Kassel",
     dhvSchedule: "Jeden dritten Donnerstag im Monat",
     dhvBody: "Wir sind Gastgeber für die Kasseler Ortsgruppe des Deutschen Hanfverbands. Beim offenen Treffen kannst du die Ortsgruppe kennenlernen und dich mit ihr austauschen.",
-    dhvFlyer: "Offenes Treffen im November",
-    dhvDate: "Donnerstag, 19. November 2026, ab 19 Uhr",
+    dhvFlyer: "Offenes Treffen im Dezember",
+    dhvDate: "Donnerstag, 17. Dezember 2026, ab 19 Uhr",
     dhvLink: "Hier gucken auf DHV Kassel",
+    adventLabel: "Advents-Special · 1. – 24. Dezember",
+    adventTitle: "Haze & Chill Adventskalender auf Instagram",
+    adventBody: "Jeden Tag ein neues Türchen auf Instagram: weihnachtliche Specials, Überraschungen und Community-Aktionen direkt von @haze_and_chill_cafe.",
+    adventCta: "Adventskalender auf Instagram ansehen",
   },
   en: {
     title: "Events at Haze & Chill",
     intro: "Recap of the Living Soil Crew Christmas Event alongside our monthly community gatherings in Kassel.",
     monthlyHeading: "Monthly Events & Flyers",
     livingSoilSchedule: "First Friday of every month",
-    livingSoilBody: "Once a month, we put on an evening at the café together with the Living Soil Crew.",
-    livingSoilFlyer: "Kassel Canna Cup · Christmas Edition",
-    livingSoilDate: "Friday, 4 December 2026 at 7 pm",
+    livingSoilBody: "Once a month, we host the Kassel Canna Cup at the café together with the Living Soil Crew — view all 2027 dates.",
+    livingSoilFlyer: "Kassel Canna Cup · 2027 Dates",
+    livingSoilDate: "First Friday from 8 pm (Starts: 8 Jan 2027)",
+    livingSoilLink: "2027 dates on DHV Kassel",
     dhvTitle: "Open meeting of the DHV Kassel local chapter",
     dhvSchedule: "Third Thursday of every month",
     dhvBody: "We host the Kassel chapter of the German Hemp Association. Come along to the open meeting to get to know the group and join the conversation.",
-    dhvFlyer: "November open meeting",
-    dhvDate: "Thursday, 19 November 2026 from 7 pm",
+    dhvFlyer: "December open meeting",
+    dhvDate: "Thursday, 17 December 2026 from 7 pm",
     dhvLink: "View on DHV Kassel",
+    adventLabel: "Advent Special · 1 – 24 December",
+    adventTitle: "Haze & Chill Advent Calendar on Instagram",
+    adventBody: "A new door every day on Instagram: festive specials, surprises and community highlights from @haze_and_chill_cafe.",
+    adventCta: "View Advent Calendar on Instagram",
   },
 };
 
@@ -58,12 +67,12 @@ export function EventsView() {
       body: t.livingSoilBody,
       flyer: t.livingSoilFlyer,
       date: t.livingSoilDate,
-      dateTime: "2026-12-04T19:00:00+01:00",
-      image: "/events/canna-cup-dezember.png",
-      width: 1080,
-      height: 1350,
-      href: DHV_KASSEL_CHRISTMAS_URL,
-      linkLabel: christmas.dhvCta,
+      dateTime: "2027-01-08T20:00:00+01:00",
+      image: "/events/canna-cup-termine-2027.jpg",
+      width: 768,
+      height: 1024,
+      href: "https://www.dhvkassel.de/veranstaltungen/kasseler-canna-cup-termine-2027/",
+      linkLabel: t.livingSoilLink,
     },
     {
       title: t.dhvTitle,
@@ -71,11 +80,11 @@ export function EventsView() {
       body: t.dhvBody,
       flyer: t.dhvFlyer,
       date: t.dhvDate,
-      dateTime: "2026-11-19T19:00:00+01:00",
-      image: "/events/dhv-kassel-november.png",
-      width: 1122,
-      height: 1402,
-      href: DHV_KASSEL_HOME_URL,
+      dateTime: "2026-12-17T19:00:00+01:00",
+      image: "/events/dhv-treffen-17-dezember-2026.png",
+      width: 1120,
+      height: 1400,
+      href: "https://www.dhvkassel.de/veranstaltungen/dhv-treffen-17-dezember-2026/",
       linkLabel: t.dhvLink,
     },
   ];
@@ -208,6 +217,54 @@ export function EventsView() {
                   </figure>
                 </article>
               ))}
+            </div>
+          </section>
+
+          <section
+            id="adventskalender"
+            aria-labelledby="adventskalender-heading"
+            className="mt-14 overflow-hidden rounded-3xl border border-amber-400/30 bg-white/[0.04] p-6 sm:p-9"
+          >
+            <div className="grid items-center gap-8 md:grid-cols-[320px_1fr]">
+              <a
+                href="https://www.instagram.com/haze_and_chill_cafe/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group overflow-hidden rounded-2xl border border-white/10 bg-black/40"
+              >
+                <Image
+                  src="/events/adventskalender-2026.png"
+                  alt={t.adventTitle}
+                  width={1080}
+                  height={1080}
+                  className="h-auto w-full transition-transform duration-300 group-hover:scale-[1.02]"
+                />
+              </a>
+              <div className="flex flex-col items-start">
+                <p className="flex items-center gap-2 text-sm font-semibold text-amber-300">
+                  <Gift className="h-4 w-4 shrink-0" aria-hidden />
+                  {t.adventLabel}
+                </p>
+                <h2
+                  id="adventskalender-heading"
+                  className="mt-3 font-display text-2xl font-bold text-white sm:text-3xl"
+                >
+                  {t.adventTitle}
+                </h2>
+                <p className="mt-3 text-sm leading-relaxed text-violet-100/80 sm:text-base">
+                  {t.adventBody}
+                </p>
+                <a
+                  href="https://www.instagram.com/haze_and_chill_cafe/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-full bg-emerald-400 px-5 text-sm font-semibold text-black transition-colors hover:bg-emerald-300"
+                >
+                  <Instagram className="h-4 w-4 shrink-0" aria-hidden />
+                  {t.adventCta}
+                  <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden />
+                </a>
+              </div>
             </div>
           </section>
         </div>
