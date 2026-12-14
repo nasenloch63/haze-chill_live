@@ -95,6 +95,11 @@ test("HTTP → SMTP request contract, failures, abuse controls and fixed recipie
       assert.equal(sent.at(-1).cc.address, "habibhayati85@icloud.com");
       process.env.RESERVATION_RECIPIENT_EMAIL = "info@naser-solutions.de";
     });
+    await context.test("apex domain origin (https://haze-chill.com) is accepted alongside www", async () => {
+      const response = await POST(request(payload, { origin: "https://haze-chill.com" }));
+      assert.equal(response.status, 200);
+      assert.equal((await response.json()).code, "sent");
+    });
     await context.test("foreign origin, malformed payload, honeypot and oversized body never send email", async () => {
       const before = sent.length;
       assert.equal((await POST(request(payload, { origin: "https://evil.example" }))).status, 403);

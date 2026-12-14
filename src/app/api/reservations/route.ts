@@ -33,6 +33,11 @@ export async function POST(request: Request) {
   const origin = request.headers.get("origin");
   const requestUrl = new URL(request.url);
   const allowedOrigins = new Set([seoConfig.baseUrl, requestUrl.origin]);
+  try {
+    const base = new URL(seoConfig.baseUrl);
+    const altHost = base.hostname.startsWith("www.") ? base.hostname.slice(4) : `www.${base.hostname}`;
+    allowedOrigins.add(`${base.protocol}//${altHost}${base.port ? `:${base.port}` : ""}`);
+  } catch {}
   if (process.env.VERCEL_URL) allowedOrigins.add(`https://${process.env.VERCEL_URL}`);
   if (process.env.NODE_ENV === "development") {
     const port = requestUrl.port || "3000";
