@@ -13,7 +13,16 @@ export const metadata: Metadata = {
   metadataBase: new URL(seoConfig.baseUrl),
   title: { default: seoConfig.defaultTitle, template: seoConfig.titleTemplate },
   description: seoConfig.defaultDescription,
-  icons: { icon: "/gallery/favicon.svg" },
+  icons: {
+    icon: [
+      { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+      { url: "/favicon-192x192.png", sizes: "192x192", type: "image/png" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    shortcut: [{ url: "/favicon.ico" }],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1 };
 
